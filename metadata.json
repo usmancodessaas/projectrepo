@@ -1,0 +1,5 @@
+{
+  "name": "Slide to Reveal Container",
+  "description": "A React application demonstrating a container that slides to the left on click to reveal hidden content underneath, with a smooth, reversible CSS transition.",
+  "requestFramePermissions": []
+}
